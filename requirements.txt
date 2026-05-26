@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+plotly
+pdfplumber
+PyPDF2
+sentence-transformers
+python-jobspy
+wordcloud
+matplotlib
+openpyxl
+scikit-learn
+requests
+beautifulsoup4
+Pillow
+folium
+streamlit-folium
